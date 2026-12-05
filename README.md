@@ -36,5 +36,5 @@ graph TD
     C --> G[Home]
     C --> H[Analytics]
     D --> I[helpers]
-    D --> J[constants]
+    D --> J[constants].
 ```

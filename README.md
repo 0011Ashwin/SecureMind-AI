@@ -13,6 +13,8 @@ To install the project dependencies:
 npm install
 ```
 
+Set `GEMINI_API_KEY` in `.env.local` to your Gemini API key.
+
 To start the development server:
 ```bash
 npm run dev
